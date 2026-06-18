@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 const MOMENTS = [
   {
     year: '2024',
-    line: 'Started B.Tech in Computer Science at LNCT Bhopal.',
+    line: 'Started B.Tech in Artificial Intelligence & Machine Learning at LNCT Bhopal.',
   },
   {
     year: '2026',
@@ -16,7 +16,7 @@ const MOMENTS = [
   },
   {
     year: '2026 →',
-    line: 'AI & Data Science Intern at Refftonix, building end-to-end ML models.',
+    line: 'AI & Deep Learning Intern at Refftonix, building end-to-end ML models.',
   },
   {
     year: 'Now',
