@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #080808;
+  --color-surface: #111111;
+  --color-bone: #E8E3D9;
+  --color-muted: #7A7672;
+  --color-gold: #C9A84C;
+
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* ── Reset ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  background: #080808;
+  color: #E8E3D9;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+/* ── Lenis ─────────────────────────────────── */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth       { scroll-behavior: auto !important; }
+.lenis.lenis-stopped      { overflow: hidden; }
+
+/* ── Clip Reveal utility ───────────────────── */
+.clip-wrap { overflow: hidden; display: block; }
+
+/* ── Hairline border ───────────────────────── */
+.hairline     { border: 1px solid rgba(232,227,217,.1); }
+.hairline-top { border-top: 1px solid rgba(232,227,217,.1); }
+
+/* ── Frame double-border ───────────────────── */
+.frame {
+  position: relative;
+  border: 1px solid rgba(232,227,217,.12);
+  padding: 6px;
+}
+.frame::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(232,227,217,.06);
+  pointer-events: none;
+}
+
+/* ── Custom scrollbar ──────────────────────── */
+::-webkit-scrollbar       { width: 2px; }
+::-webkit-scrollbar-track { background: #080808; }
+::-webkit-scrollbar-thumb { background: rgba(232,227,217,.15); border-radius: 2px; }
